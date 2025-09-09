@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F4f4f9 ;
+}
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+
+.logo {
+    font-family: 'Montserrat', sans-serif; 
+    font-size: 35px; 
+    font-weight: 700; 
+    margin-left: 10px;
+    color: #ff5733; 
+    text-transform: uppercase; 
+    letter-spacing: 2px; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); 
+}
+.navheads a {
+    transition: transform 0.5s ease, opacity 0.5s ease; 
+}
+
+.navheads a:hover {
+    transform: scale(1.2); 
+    opacity: 0.8; 
+}
+
+.navbar {
+    background-color: #1a1a40; 
+    color: white;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    padding-right: 90px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navheads {
+    display: flex;
+    justify-content: flex-end; 
+    flex-grow: 1; 
+    gap: 40px;
+}
+
+a {
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    transition: color 0.25s; 
+}
+
+.container {
+    margin-top: -25px;
+    background-color: white; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    max-width: 800px;
+    padding: 35px;
+    width: 1400px;
+    margin-left: 330px;
+    border-radius: 45px;
+    border: 1px solid black;
+}
+
+.image-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 25px; 
+}
+
+.form-container {
+    flex: 1;
+    padding: 40px;
+    
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form input {
+    margin-bottom: 15px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 35px; 
+    font-size: 16px;
+    transition: border-color 0.3s; 
+}
+
+.form button {
+    padding: 15px;
+    background-color: #1A1A40;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    border-radius: 25px;
+}
+
+.form button:hover {
+    background-color: #FF6F3C;
+}
+form p {
+    margin-top: 15px;
+    text-align: center;
+}
+.form a {
+    color: #1A1A40;
+    text-decoration: none;
+}
+.form a:hover {
+    color: #FF6F3C;
+    text-decoration: underline;
+}
+.hidden {
+    display: none;
+}
+
+

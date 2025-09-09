@@ -1,0 +1,363 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F4f4f9;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif; 
+    font-size: 35px; 
+    font-weight: 700; 
+    margin-left: 10px;
+    color: #ff5733; 
+    text-transform: uppercase; 
+    letter-spacing: 2px; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); 
+}
+.navbar {
+    background-color: #1a1a40; 
+    padding-right: 90px;
+    color: white;
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+}
+
+.navheads a {
+    transition: transform 0.5s ease, opacity 0.5s ease; 
+}
+
+.navheads a:hover {
+    transform: scale(1.2); 
+    opacity: 0.8; 
+}
+
+.navheads {
+    display: flex;
+    justify-content: flex-end; 
+    flex-grow: 1; 
+    gap: 40px;
+}
+
+a {
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
+.bar {
+    width: 1500px;
+    height: 40px;
+    background-color: #1a1a40;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+    
+}
+.bar ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+.bar ul li {
+    font-size: 16px;
+    font-weight: bold;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.fotokryesore{
+    margin-left: 25px;
+    width: 1500px;
+ 
+}
+.fotokryesore {
+    transition: transform 0.5s ease, opacity 0.5s ease; 
+}
+
+.fotokryesore:hover {
+    transform: scale(1.1); 
+    opacity: 0.8; 
+}
+.radiusimg{
+    border-radius: 20%; 
+    object-fit: cover;
+
+}
+.bestprodutcs{
+    color: #ff6f3C; ;
+    font-size: 40px;
+    text-align: center;
+    background: #F4f4f9;
+}
+main{
+    background-color: #F4f4f9;
+}
+.produkti1 {
+    width: 420px;
+    height: 650px;
+    color: #1a1a40;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center; 
+    gap: 0; 
+    padding: 10px; 
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+.produkti1 {
+    transition: transform 0.5s ease, opacity 0.5s ease; 
+}
+
+.produkti1:hover {
+    transform: scale(1.1); 
+    opacity: 0.8; 
+}
+
+.produkti1 img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin: 0; 
+    
+}
+
+.produkti1 h2 {
+    margin: 0; 
+    font-size: 24px;
+    line-height: 1; 
+}
+
+.ishte1 {
+    font-size: 20px;
+    background-color: #ff6f3C;
+    color: #1a1a40;
+    width: auto;
+    padding: 2px 5px; 
+    border-radius: 5px;
+    text-decoration: line-through;
+}
+.ishte1, .eshte1 {
+    margin: 0; 
+    line-height: 1; 
+    padding: 2px 0; 
+}
+.eshte1 {
+    font-size: 29px;
+    color: #1a1a40;
+    font-weight: bold;
+}
+.produkti2 {
+    width: 420px;
+    height: 650px;
+    color: #1a1a40;
+    display: flex;
+    padding-top: 190px;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center; 
+    gap: 0;
+    padding: 10px; 
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+.produkti2 {
+    transition: transform 0.5s ease, opacity 0.5s ease; 
+}
+
+.produkti2:hover {
+    transform: scale(1.1); 
+    opacity: 0.8; 
+}
+.produkti2 img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin: 0; 
+}
+
+.produkti2 h2 {
+    margin: 0; 
+    font-size: 24px;
+    line-height: 1; 
+}
+
+.ishte2, .eshte2 {
+    margin: 0; 
+    line-height: 1; 
+    padding: 2px 0; 
+}
+
+.ishte2 {
+    font-size: 20px;
+    background-color: #ff6f3C;
+    color: #1a1a40;
+    width: auto;
+    padding: 2px 5px; 
+    border-radius: 5px;
+    text-decoration: line-through;
+}
+
+.eshte2 {
+    font-size: 29px;
+    color: #1a1a40;
+    font-weight: bold;
+}
+.bestp {
+    display: flex; 
+    flex-direction: row; 
+    justify-content: center; 
+    align-items: flex-start; 
+    gap: 20px; 
+    padding: 20px; 
+    background-color: #F4f4f9;
+}
+
+.blejbut{
+    background-color: #1a1a40;
+    width: 190px;
+    height: 50px;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    border-radius: 20px;
+}
+.textfundi1 {
+    background-color: #f4f4f9;
+    width: 380px;
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border-radius: 35px;
+    position: relative; 
+    z-index: 2; 
+    margin-left: 50px;
+    margin-top: 50px;
+    padding-left: 30px;
+    padding-bottom: 50px;
+
+}
+
+.signbut {
+    background-color: #1a1a40;
+    width: 150px;
+    border-radius: 25px;
+    color: white;
+    position: relative; 
+    z-index: 3;
+}
+.signbut {
+    transition: transform 0.5s ease, opacity 0.5s ease; 
+}
+
+.signbut:hover {
+    transform: scale(1.2); 
+    opacity: 0.8; 
+}
+.kutia {
+    width: 700px;
+    height: 400px; 
+    background-image: url('img/happypeople.jpg'); 
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center; 
+    border-radius: 100px;
+    position: absolute; 
+    width: 700px; 
+    z-index: 1; 
+    background-color: #dcdcdc; 
+}
+.box1{
+    display: flex;
+    padding-top: 250px;
+    margin-left: 20px;
+    
+}
+.box2{
+    width: 700px;
+    background-color:#A3D9B5;
+    border-radius: 100px;
+    margin-left: 242px;
+    margin-top: 250px;
+    height: 400px;
+    padding: auto;
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    line-height: 30px;
+}
+.logot li:hover {
+    color: #007bff; 
+}
+.end{
+    display: flex;
+    flex-direction: row;
+    margin-top: -170px;
+
+}
+ul{
+    list-style-type: none;
+}
+.made{
+    color: white;
+    z-index: 4;
+    font-size: 22px;
+}
+.kosovaflag{
+    border-radius: 25px;
+    margin-left: 175px;
+    margin-top:-50px;
+}
+.logot{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-top: -10px;
+    margin: left -35px;
+
+}
+.box4{
+    padding-left: 50px;
+}
+.box5{
+    margin-left: 820px;
+    margin-top: -110px;
+    font-size: 25px;
+}
+.paylogo{
+    margin-top: -15px;
+}
+.aboutus{
+    color: black;
+    font-size: 17px;
+}
+.box2 li:hover {
+    color: #007bff;
+    background-color: #e0f7fa;  /* Ndryshon ngjyrën e sfondit */
+}
+
+
+
+
+
+
+
+
+

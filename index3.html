@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main3.css">
+</head>
+<body>
+    <script src="app3.js"></script> 
+    <div class="navbar">
+        <div ><p class="logo">PowerFit Shop</p></div>
+        <div class="navlogo"><img src="" alt="" width=""></div>
+        <div class="navheads">
+            <a href="index.html">HOME</a>
+            <a href="index2.html">PRODUCTS</a>
+            <a href="index4.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+            <a href="index3.html">ACCOUNT</a>
+            <a href="news.html">NEWS</a>
+        </div>
+    </div>
+    <br><br><br><br><br>
+    <div class="container">
+        <div class="image-container">
+            <img src="img/protein1-1.avif" alt="Protein Image">
+        </div>
+        <div class="form-container">
+            <form id="login-form" class="form" action="login.php" method="POST">
+                <h2>Log In</h2>
+                <input type="text" name="username" placeholder="Username" required>
+                <input name="password" type="password" placeholder="Password" required>
+                <button type="submit">Log In</button>
+                <p>Don't have an account? <a href="#" id="show-signup">Sign Up</a></p>
+            </form>
+            <form id="signup-form" class="form hidden" action="register.php" method="POST">
+                <h2>Sign Up</h2>
+                <input type="text" name="username" placeholder="Username" required>
+                <input type="email"  name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit">Sign Up</button>
+                <p>Already have an account? <a href="#" id="show-login">Log In</a></p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

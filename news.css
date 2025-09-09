@@ -1,0 +1,142 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F4f4f9;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif; 
+    font-size: 35px; 
+    font-weight: 700; 
+    margin-left: 10px;
+    color: #ff5733; 
+    text-transform: uppercase; 
+    letter-spacing: 2px; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); 
+}
+.navbar {
+    background-color: #1a1a40; 
+    padding-right: 90px;
+    color: white;
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+}
+
+.navheads a {
+    transition: transform 0.5s ease, opacity 0.5s ease; 
+}
+
+.navheads a:hover {
+    transform: scale(1.2); 
+    opacity: 0.8; 
+}
+
+.navheads {
+    display: flex;
+    justify-content: flex-end; 
+    flex-grow: 1; 
+    gap: 40px;
+}
+
+a {
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
+.bar {
+    width: 1500px;
+    height: 40px;
+    background-color: #1a1a40;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+}
+.bar ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+h1 {
+    text-align: center;
+    color: #333;
+}
+.news-article {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+.news-article h2 {
+    color: #007bff;
+}
+.news-article p {
+    color: #555;
+}
+.news-article a {
+    color: #ff5733;
+    text-decoration: none;
+    font-weight: bold;
+}
+.news-article a:hover {
+    text-decoration: underline;
+}
+.calculator {
+    background-color: white;
+    padding-right: 40px;
+    padding-left: 40px;
+    border-radius: 30px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+    width: 500px;
+    text-align: center;
+    color: #ff5733; 
+    border:1px solid #1a1a40;
+    margin-top: 25px;
+    margin-left: 400px;
+
+}
+.input {
+    width: 100%;
+    border:1px solid #1a1a40;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid ;
+    background-color: #F4f4f9;
+
+}
+.button {
+    padding: 10px 20px;
+    background-color:#A3D9B5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    border:1px solid #1a1a40;
+}
+.button:hover {
+    background-color: #218838;
+}
+.result {
+    margin-top: 20px;
+    font-size: 1.2em;
+    color: #333;
+}
